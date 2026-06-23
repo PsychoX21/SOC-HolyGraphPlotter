@@ -1,0 +1,39 @@
+# Executables
+*.exe
+*.out
+*.app
+*.bin
+
+# Object Files and Libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# CMake Build Directories
+build/
+CMakeSettings.json
+CMakeUserPresets.json
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# IDEs and Editors
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.filters
+
+# System and Temp Files
+.DS_Store
+Thumbs.db
+*~
+*.tmp
+*.log
