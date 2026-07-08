@@ -1,0 +1,2 @@
+sin(pi * x - t) * cos(pi * y - t)
+0.5 * e ^ (-abs(x) - abs(y)) * cos(t)
